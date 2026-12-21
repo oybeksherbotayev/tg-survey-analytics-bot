@@ -1,0 +1,115 @@
+{
+  "survey_id": "digital_service_intake_v1",
+  "titles": {
+    "uz": "IT Xizmatlar va Loyiha Buyurtma So'rovnomasi",
+    "en": "Digital Services & Project Intake Survey"
+  },
+  "descriptions": {
+    "uz": "1 daqiqalik qisqa so'rovnomani to'ldiring — sizga mos taklif, muddat va narx hisoblab beramiz.",
+    "en": "Complete this 1-minute smart survey so we can prepare a tailored proposal, timeline, and estimate."
+  },
+  "start_question": "service_type",
+  "questions": [
+    {
+      "id": "service_type",
+      "type": "choice",
+      "prompts": {
+        "uz": "Sizga qaysi xizmat turi kerak?",
+        "en": "Which service are you looking for?"
+      },
+      "options": [
+        {
+          "value": "telegram_bot",
+          "labels": { "uz": "Telegram Bot yaratish", "en": "Telegram Bot Development" },
+          "next_question": "bot_category"
+        },
+        {
+          "value": "website",
+          "labels": { "uz": "Web sayt yaratish", "en": "Website / Web App" },
+          "next_question": "web_category"
+        },
+        {
+          "value": "osint_audit",
+          "labels": { "uz": "OSINT va Xavfsizlik Auditi", "en": "OSINT & Security Audit" },
+          "next_question": "budget"
+        },
+        {
+          "value": "automation",
+          "labels": { "uz": "So'rovnoma / Ma'lumot avtomatizatsiyasi", "en": "Survey / Data Automation" },
+          "next_question": "budget"
+        }
+      ],
+      "next_question": "budget"
+    },
+    {
+      "id": "bot_category",
+      "type": "choice",
+      "prompts": {
+        "uz": "Qanday turdagi Telegram bot kerak?",
+        "en": "What type of Telegram bot do you need?"
+      },
+      "options": [
+        { "value": "survey_lead", "labels": { "uz": "So'rovnoma va ariza yig'ish", "en": "Survey & Lead Collection" } },
+        { "value": "ecommerce", "labels": { "uz": "Onlayn do'kon / buyurtma boti", "en": "E-commerce / Order Bot" } },
+        { "value": "crm_notify", "labels": { "uz": "CRM / Admin bildirishnoma boti", "en": "CRM / Notification Bot" } }
+      ],
+      "next_question": "budget"
+    },
+    {
+      "id": "web_category",
+      "type": "choice",
+      "prompts": {
+        "uz": "Qanday turdagi web sayt kerak?",
+        "en": "What type of website do you need?"
+      },
+      "options": [
+        { "value": "landing", "labels": { "uz": "1 sahifali Landing Page", "en": "Single-Page Landing Site" } },
+        { "value": "dashboard", "labels": { "uz": "Admin Dashboard / So'rovnoma sayti", "en": "Dashboard / Survey Web App" } },
+        { "value": "portfolio", "labels": { "uz": "Kompaniya / Shaxsiy portfolio", "en": "Business / Personal Portfolio" } }
+      ],
+      "next_question": "budget"
+    },
+    {
+      "id": "budget",
+      "type": "choice",
+      "prompts": {
+        "uz": "Taxminiy byudjetingiz qancha?",
+        "en": "What is your estimated budget?"
+      },
+      "options": [
+        { "value": "under_100", "labels": { "uz": "$50 - $100 (Boshlang'ich)", "en": "$50 - $100 (Starter)" } },
+        { "value": "100_300", "labels": { "uz": "$100 - $300 (Biznes)", "en": "$100 - $300 (Business)" } },
+        { "value": "300_plus", "labels": { "uz": "$300+ (Katta loyiha)", "en": "$300+ (Enterprise / Custom)" } }
+      ],
+      "next_question": "urgency_rating"
+    },
+    {
+      "id": "urgency_rating",
+      "type": "rating",
+      "prompts": {
+        "uz": "Loyiha qanchalik shoshilinch? (1 = shoshilinch emas, 5 = juda tez kerak)",
+        "en": "How urgent is this project? (1 = flexible, 5 = urgent ASAP)"
+      },
+      "next_question": "phone"
+    },
+    {
+      "id": "phone",
+      "type": "phone",
+      "prompts": {
+        "uz": "Bog'lanish uchun telefon raqamingizni yuboring (tugma orqali yoki yozing):",
+        "en": "Please share your contact phone number (tap button or type it):"
+      },
+      "next_question": "notes"
+    },
+    {
+      "id": "notes",
+      "type": "text",
+      "required": false,
+      "prompts": {
+        "uz": "Loyiha haqida qisqacha qo'shimcha izohingiz bormi? (Ixtiyoriy)",
+        "en": "Any extra details or links about your project? (Optional)"
+      },
+      "next_question": null
+    }
+  ]
+}
